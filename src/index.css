@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f4f3ff;
+  color: #1e1b4b;
+}
+
+.slop-glow {
+  box-shadow: 0 0 28px rgba(139, 92, 246, 0.35);
+}

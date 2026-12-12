@@ -1,0 +1,6 @@
+{
+  "name": "EduPulse AI Attendance",
+  "description": "School attendance management portal with student rosters, daily roll call, reporting, and AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
