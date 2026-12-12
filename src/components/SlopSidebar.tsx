@@ -53,7 +53,7 @@ export const SlopSidebar: React.FC<Props> = ({ activeTab, onSelectTab }) => {
             return (
               <button
                 key={item.id}
-                onClick={() => onSelectTab(item.id)}
+                onClick={item.id === 'students' ? () => {} : () => onSelectTab(item.id)}
                 className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-mono transition-all ${
                   isActive
                     ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-purple-500/30 border border-white/20'
